@@ -1,3 +1,7 @@
+> **Fork** — [![Last Commit](https://img.shields.io/github/last-commit/stussysenik/gpuweb?style=flat-square)]()
+
+---
+
 # W3C _GPU for the Web_ Community Group
 
 <img alt="WebGPU logo" src="logo/webgpu-responsive.svg" width="400">
